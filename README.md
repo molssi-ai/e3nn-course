@@ -107,7 +107,7 @@ e3nn-course/
 | `09b_allegro_implementation.ipynb` | Block-by-block Allegro; trained on rMD17 aspirin under Lesson 08c's protocol and compared with NequIP on the same frames. |
 | `10a_ace_theory.ipynb` | Atomic Cluster Expansion: body order, the density trick, completeness. |
 | `10b_mace_theory.ipynb` | MACE: higher-order equivariant message passing = ACE + message passing; the design-space view. |
-| `10c_mace_implementation.ipynb` | Block-by-block MACE in e3nn; training and evaluating forces/energies. |
+| `10c_mace_implementation.ipynb` | Block-by-block MACE in e3nn; trained on rMD17 aspirin under Lesson 08c's protocol and compared with NequIP and Allegro on the same frames. |
 
 ### Part V: Applications (Lesson 11)
 
